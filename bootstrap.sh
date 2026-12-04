@@ -73,7 +73,7 @@ docker info >/dev/null 2>&1 || fail "Il demone Docker non risponde.
      • se dice permission denied:  sudo usermod -aG docker \$USER, poi riapri la sessione SSH"
 
 # ── Intro ─────────────────────────────────────────────────────────────────────
-echo -e "\n${BOLD}Figaro Secure Gateway — bootstrap${RESET}"
+echo -e "\n${BOLD}Figaro AI Secure Gateway — bootstrap${RESET}"
 echo    "  Questo script prepara una nuova installazione in 3 passi:"
 echo -e "    ${CYAN}1.${RESET} scarica la configurazione ufficiale (manifest) dal repository del vendor"
 echo -e "    ${CYAN}2.${RESET} salva in modo sicuro le credenziali del registry in config/registry.env (0640)"
